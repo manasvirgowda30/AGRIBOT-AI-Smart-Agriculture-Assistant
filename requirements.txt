@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+deep-translator
+SpeechRecognition
+pillow
+plotly
+pyaudio

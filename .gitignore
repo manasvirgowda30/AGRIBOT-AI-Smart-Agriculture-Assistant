@@ -1,0 +1,4 @@
+myenv/
+__pycache__/
+voice_*.mp3
+response_*.mp3
